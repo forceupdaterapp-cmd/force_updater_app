@@ -1,4 +1,4 @@
 {
-  "show_popup": false,
+  "show_popup": true,
   "message": "A new version is available.Please update to continue"
 }
